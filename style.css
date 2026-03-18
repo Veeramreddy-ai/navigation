@@ -1,0 +1,45 @@
+nav{
+    background-color:#f4fcf4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link{
+    list-style-type: none;
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    font-size: 1rem;
+    margin-right: 90px;
+}
+
+.zero{
+    background-color: yellow;
+    padding: 3px 5px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+.btn{
+    border: 1px solid green;
+    padding: 12px 15px;
+    border-radius: 20px;
+    background-color: rgb(221, 247, 221);
+    font-size: 1rem;
+}
+
+.div{
+    font-size: 1.5rem;
+    padding-left: 100px;
+}
+
+.body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.color:hover{
+    transform: translateY(100px);
+    transition: all 1s linear 0s;
+}
